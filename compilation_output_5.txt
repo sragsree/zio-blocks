@@ -1,0 +1,1745 @@
+[info] welcome to sbt 1.11.7 (Homebrew Java 25.0.1)
+[info] loading settings for project zio-blocks-build-build from sbt-updates.sbt...
+[info] loading project definition from /Users/sssreeni/Documents/Antigravity-works/zio-blocks/project/project
+[info] loading settings for project zio-blocks-build from plugins.sbt...
+[info] loading project definition from /Users/sssreeni/Documents/Antigravity-works/zio-blocks/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (16514 settings) ...
+[info] set current project to root (in build file:/Users/sssreeni/Documents/Antigravity-works/zio-blocks/)
+[info] set current project to zio-blocks-schema (in build file:/Users/sssreeni/Documents/Antigravity-works/zio-blocks/)
+[info] compiling 14 Scala sources to /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/jvm/target/scala-3.3.7/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/SchemaVersionSpecific.scala:217:41 
+[warn] 217 |  private def getMetaName(tpe: TypeRepr, nestedTpes: List[TypeRepr] = Nil): MetaName = {
+[warn]     |                                         ^^^^^^^^^^
+[warn]     |                                         unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/SchemaVersionSpecific.scala:242:12 
+[warn] 242 |        val tpeTypeArgs =
+[warn]     |            ^^^^^^^^^^^
+[warn]     |            unused local definition
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/TypeIdMacros.scala:34:10 
+[warn] 34 |      val params = sym.typeMembers.filter(_.isTypeParam).sortBy(_.name) // sorting might be needed checking definition order?
+[warn]    |          ^^^^^^
+[warn]    |          unused local definition
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:3:24 
+[warn] 3 |import scala.annotation.experimental
+[warn]   |                        ^^^^^^^^^^^^
+[warn]   |                        unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:142:16 
+[warn] 142 |  def option[A](param: TypeId[A]): TypeId[Option[A]] = 
+[warn]     |                ^^^^^
+[warn]     |                unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:145:14 
+[warn] 145 |  def some[A](param: TypeId[A]): TypeId[Some[A]] =
+[warn]     |              ^^^^^
+[warn]     |              unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:150:14 
+[warn] 150 |  def list[A](param: TypeId[A]): TypeId[List[A]] =
+[warn]     |              ^^^^^
+[warn]     |              unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:153:16 
+[warn] 153 |  def vector[A](param: TypeId[A]): TypeId[Vector[A]] =
+[warn]     |                ^^^^^
+[warn]     |                unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:156:13 
+[warn] 156 |  def set[A](param: TypeId[A]): TypeId[Set[A]] =
+[warn]     |             ^^^^^
+[warn]     |             unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:159:16 
+[warn] 159 |  def map[K, V](key: TypeId[K], value: TypeId[V]): TypeId[Map[K, V]] =
+[warn]     |                ^^^
+[warn]     |                unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:159:32 
+[warn] 159 |  def map[K, V](key: TypeId[K], value: TypeId[V]): TypeId[Map[K, V]] =
+[warn]     |                                ^^^^^
+[warn]     |                                unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:162:13 
+[warn] 162 |  def seq[A](param: TypeId[A]): TypeId[Seq[A]] =
+[warn]     |             ^^^^^
+[warn]     |             unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:165:20 
+[warn] 165 |  def indexedSeq[A](param: TypeId[A]): TypeId[IndexedSeq[A]] =
+[warn]     |                    ^^^^^
+[warn]     |                    unused explicit parameter
+[warn] -- [E198] Unused Symbol Warning: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala:168:18 
+[warn] 168 |  def arraySeq[A](param: TypeId[A]): TypeId[scala.collection.immutable.ArraySeq[A]] =
+[warn]     |                  ^^^^^
+[warn]     |                  unused explicit parameter
+[info] [patched file /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/TypeId.scala]
+[warn] 14 warnings found
+[info] done compiling
+[info] compiling 18 Scala sources to /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/jvm/target/scala-3.3.7/classes ...
+[warn] 14 warnings found
+[info] done compiling
+[info] compiling 13 Scala sources to /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/jvm/target/scala-3.3.7/test-classes ...
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:1897:22 
+[error] 1897 |            typeName: TypeName[A],
+[error]      |                      ^^^^^^^^
+[error]      |                      Not found: type TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:1910:22 
+[error] 1910 |            typeName: TypeName[A],
+[error]      |                      ^^^^^^^^
+[error]      |                      Not found: type TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:1923:22 
+[error] 1923 |            typeName: TypeName[A],
+[error]      |                      ^^^^^^^^
+[error]      |                      Not found: type TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:1936:22 
+[error] 1936 |            typeName: TypeName[C[A]],
+[error]      |                      ^^^^^^^^
+[error]      |                      Not found: type TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:1950:22 
+[error] 1950 |            typeName: TypeName[M[K, V]],
+[error]      |                      ^^^^^^^^
+[error]      |                      Not found: type TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:1977:22 
+[error] 1977 |            typeName: TypeName[A],
+[error]      |                      ^^^^^^^^
+[error]      |                      Not found: type TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/js-jvm/src/test/scala-3/zio/blocks/schema/NeotypeSupportSpec.scala:25:31 
+[error] 25 |      assert(Planet.name.focus.typeName)(
+[error]    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]    |value typeName is not a member of zio.blocks.schema.Reflect.Bound[zio.blocks.schema.NeotypeSupportSpec.Name]
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/js-jvm/src/test/scala-3/zio/blocks/schema/NeotypeSupportSpec.scala:27:10 
+[error] 27 |          TypeName[Name](Namespace(Seq("zio", "blocks", "schema"), Seq("NeotypeSupportSpec")), "Name")
+[error]    |          ^^^^^^^^
+[error]    |          Not found: TypeName
+[error]    |----------------------------------------------------------------------------
+[error]    | Explanation (enabled by `-explain`)
+[error]    |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]    | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]    | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]    | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]    | `class`, `enum`, or `trait` declarations.
+[error]    |
+[error]    | Identifiers refer to matching declarations in their environment, or they can be
+[error]    | imported from elsewhere.
+[error]    |
+[error]    | Possible reasons why no matching declaration was found:
+[error]    |  - The declaration or the use is mis-spelt.
+[error]    |  - An import is missing.
+[error]     ----------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/js-jvm/src/test/scala-3/zio/blocks/schema/NeotypeSupportSpec.scala:77:29 
+[error] 77 |      assert(schema1.reflect.typeName)(
+[error]    |             ^^^^^^^^^^^^^^^^^^^^^^^^
+[error]    |value typeName is not a member of zio.blocks.schema.Reflect.Bound[
+[error]    |  Option[zio.blocks.schema.NeotypeSupportSpec.Name]], but could be made available as an extension method.
+[error]    |
+[error]    |The following import might make progress towards fixing the problem:
+[error]    |
+[error]    |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]    |  reflectiveUncheckedNonOverloadedSelectable
+[error]    |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/js-jvm/src/test/scala-3/zio/blocks/schema/NeotypeSupportSpec.scala:79:10 
+[error] 79 |          TypeName.option(
+[error]    |          ^^^^^^^^
+[error]    |          Not found: TypeName
+[error]    |----------------------------------------------------------------------------
+[error]    | Explanation (enabled by `-explain`)
+[error]    |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]    | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]    | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]    | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]    | `class`, `enum`, or `trait` declarations.
+[error]    |
+[error]    | Identifiers refer to matching declarations in their environment, or they can be
+[error]    | imported from elsewhere.
+[error]    |
+[error]    | Possible reasons why no matching declaration was found:
+[error]    |  - The declaration or the use is mis-spelt.
+[error]    |  - An import is missing.
+[error]     ----------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/js-jvm/src/test/scala-3/zio/blocks/schema/NeotypeSupportSpec.scala:119:29 
+[error] 119 |      assert(schema1.reflect.typeName)(
+[error]     |             ^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Bound[List[zio.blocks.schema.NeotypeSupportSpec.Name]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/js-jvm/src/test/scala-3/zio/blocks/schema/NeotypeSupportSpec.scala:121:10 
+[error] 121 |          TypeName.list(
+[error]     |          ^^^^^^^^
+[error]     |          Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:34:28 
+[error] 34 |        assert(record.map(_.typeName))(
+[error]    |                          ^^^^^^^^^^
+[error]    |value typeName is not a member of zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, Record1], but could be made available as an extension method.
+[error]    |
+[error]    |The following import might make progress towards fixing the problem:
+[error]    |
+[error]    |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]    |  reflectiveUncheckedNonOverloadedSelectable
+[error]    |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:37:14 
+[error] 37 |              TypeName(
+[error]    |              ^^^^^^^^
+[error]    |              Not found: TypeName
+[error]    |----------------------------------------------------------------------------
+[error]    | Explanation (enabled by `-explain`)
+[error]    |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]    | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]    | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]    | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]    | `class`, `enum`, or `trait` declarations.
+[error]    |
+[error]    | Identifiers refer to matching declarations in their environment, or they can be
+[error]    | imported from elsewhere.
+[error]    |
+[error]    | Possible reasons why no matching declaration was found:
+[error]    |  - The declaration or the use is mis-spelt.
+[error]    |  - An import is missing.
+[error]     ----------------------------------------------------------------------------
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:108:25 
+[error] 108 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding, Tuple4, ?]]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[Tuple4],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, Tuple4]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  : zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, Tuple4] does not have a parameter typeName
+[error] 109 |                  namespace = Namespace(Seq("scala")),
+[error] 110 |                  name = "Tuple4",
+[error] 111 |                  params = Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error] 112 |                ),
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:156:25 
+[error] 156 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding, GenericTuple4, ?
+[error]     |        ]
+[error]     |    ]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[GenericTuple4],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, GenericTuple4]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding,
+[error]     |    GenericTuple4] does not have a parameter typeName
+[error] 157 |                  namespace = Namespace(Seq("scala")),
+[error] 158 |                  name = "Tuple4",
+[error] 159 |                  params = Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error] 160 |                ),
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:193:25 
+[error] 193 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding, (Int, String), ?
+[error]     |        ]
+[error]     |    ]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[(Int, String)],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, (Int, String)]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, (Int,
+[error]     |    String)] does not have a parameter typeName
+[error] 194 |                  namespace = Namespace.scala,
+[error] 195 |                  name = "Tuple2",
+[error] 196 |                  params = Seq(TypeName.int, TypeName.string)
+[error] 197 |                ),
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:306:25 
+[error] 306 |                typeName = TypeName(Namespace.zioBlocksSchema, "Opaque"),
+[error]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding,
+[error]     |        zio.blocks.schema.Opaque, ?]
+[error]     |    ]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[zio.blocks.schema.Opaque],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, zio.blocks.schema.Opaque]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding,
+[error]     |    zio.blocks.schema.Opaque] does not have a parameter typeName
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:355:25 
+[error] 355 |                typeName = TypeName(Namespace.zioBlocksSchema, "InnerOpaque"),
+[error]     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding,
+[error]     |        zio.blocks.schema.InnerOpaque, ?]
+[error]     |    ]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[zio.blocks.schema.InnerOpaque],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record,
+[error]     |      zio.blocks.schema.InnerOpaque]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding,
+[error]     |    zio.blocks.schema.InnerOpaque] does not have a parameter typeName
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:347:21 
+[error] 346 |                  Schema[Int].reflect
+[error] 347 |                    .typeName(
+[error]     |                  ^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Bound[Int], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:348:22 
+[error] 348 |                      TypeName(
+[error]     |                      ^^^^^^^^
+[error]     |                      Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:521:31 
+[error] 521 |        assert(schema1.reflect.typeName)(
+[error]     |               ^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Bound[IArray[Int]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:522:18 
+[error] 522 |          equalTo(TypeName(Namespace(Seq("scala"), Seq("IArray$package")), "IArray", Seq(TypeName.int)))
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:522:89 
+[error] 522 |          equalTo(TypeName(Namespace(Seq("scala"), Seq("IArray$package")), "IArray", Seq(TypeName.int)))
+[error]     |                                                                                         ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:636:29 
+[error] 636 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding, Variant1], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:639:14 
+[error] 639 |              TypeName(
+[error]     |              ^^^^^^^^
+[error]     |              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:692:29 
+[error] 692 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding,
+[error]     |  zio.blocks.schema.SchemaVersionSpecificSpec.Color], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:695:14 
+[error] 695 |              TypeName(
+[error]     |              ^^^^^^^^
+[error]     |              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:711:30 
+[error] 711 |        assert(schema.reflect.typeName)(
+[error]     |               ^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Bound[Option[zio.blocks.schema.StructureId]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:713:12 
+[error] 713 |            TypeName.option(
+[error]     |            ^^^^^^^^
+[error]     |            Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:732:29 
+[error] 732 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding,
+[error]     |  zio.blocks.schema.SchemaVersionSpecificSpec.FruitEnum[?]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:735:14 
+[error] 735 |              TypeName(
+[error]     |              ^^^^^^^^
+[error]     |              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:738:29 
+[error] 738 |                params = Seq(TypeName(Namespace.scala, "Any"))
+[error]     |                             ^^^^^^^^
+[error]     |                             Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:780:29 
+[error] 780 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding, Value], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:783:14 
+[error] 783 |              TypeName(
+[error]     |              ^^^^^^^^
+[error]     |              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:787:18 
+[error] 787 |                  TypeName.int,
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:788:18 
+[error] 788 |                  TypeName.boolean,
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:789:18 
+[error] 789 |                  TypeName[(Int, Boolean)](Namespace(Seq("scala")), "Tuple2", Seq(TypeName.int, TypeName.boolean)),
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:789:82 
+[error] 789 |                  TypeName[(Int, Boolean)](Namespace(Seq("scala")), "Tuple2", Seq(TypeName.int, TypeName.boolean)),
+[error]     |                                                                                  ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:789:96 
+[error] 789 |                  TypeName[(Int, Boolean)](Namespace(Seq("scala")), "Tuple2", Seq(TypeName.int, TypeName.boolean)),
+[error]     |                                                                                                ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:790:18 
+[error] 790 |                  TypeName.list(TypeName.int),
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:791:18 
+[error] 791 |                  TypeName.map(TypeName.int, TypeName.long)
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:812:29 
+[error] 812 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding,
+[error]     |  zio.blocks.schema.Variant²], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error]     |
+[error]     |
+[error]     |where:    Variant  is a class in object Reflect
+[error]     |          Variant² is a type in the top-level definitions in package schema
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:813:25 
+[error] 813 |          isSome(equalTo(TypeName(Namespace(Seq("zio", "blocks", "schema"), Seq("OpaqueTypes$package")), "Variant")))
+[error]     |                         ^^^^^^^^
+[error]     |                         Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:859:29 
+[error] 859 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding,
+[error]     |  zio.blocks.schema.SchemaVersionSpecificSpec.LinkedList[Int]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:862:14 
+[error] 862 |              TypeName(
+[error]     |              ^^^^^^^^
+[error]     |              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:865:29 
+[error] 865 |                params = Seq(TypeName.int)
+[error]     |                             ^^^^^^^^
+[error]     |                             Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:881:29 
+[error] 881 |        assert(variant.map(_.typeName))(
+[error]     |                           ^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding,
+[error]     |  zio.blocks.schema.SchemaVersionSpecificSpec.HKEnum[Option]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:884:14 
+[error] 884 |              TypeName(
+[error]     |              ^^^^^^^^
+[error]     |              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:887:29 
+[error] 887 |                params = Seq(TypeName(Namespace.scala, "Option"))
+[error]     |                             ^^^^^^^^
+[error]     |                             Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:984:19 
+[error] 984 |        typeName = TypeName(Namespace(Seq("zio", "blocks", "schema"), Seq("SchemaVersionSpecificSpec")), "InnerId"),
+[error]     |                   ^^^^^^^^
+[error]     |                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/SchemaVersionSpecificSpec.scala:1030:17 
+[error] 1030 |      typeName = TypeName(Namespace.zioBlocksSchema, "Id"),
+[error]      |                 ^^^^^^^^
+[error]      |                 Not found: TypeName
+[error]      |--------------------------------------------------------------------------
+[error]      | Explanation (enabled by `-explain`)
+[error]      |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]      | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]      | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]      | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]      | `class`, `enum`, or `trait` declarations.
+[error]      |
+[error]      | Identifiers refer to matching declarations in their environment, or they can be
+[error]      | imported from elsewhere.
+[error]      |
+[error]      | Possible reasons why no matching declaration was found:
+[error]      |  - The declaration or the use is mis-spelt.
+[error]      |  - An import is missing.
+[error]       --------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/ZIOPreludeSupportSpec.scala:24:31 
+[error] 24 |      assert(Planet.name.focus.typeName)(
+[error]    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]    |value typeName is not a member of zio.blocks.schema.Reflect.Bound[zio.blocks.schema.ZIOPreludeSupportSpec.Name], but could be made available as an extension method.
+[error]    |
+[error]    |The following import might make progress towards fixing the problem:
+[error]    |
+[error]    |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]    |  reflectiveUncheckedNonOverloadedSelectable
+[error]    |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/ZIOPreludeSupportSpec.scala:26:10 
+[error] 26 |          TypeName[Name](Namespace(Seq("zio", "blocks", "schema"), Seq("ZIOPreludeSupportSpec")), "Name")
+[error]    |          ^^^^^^^^
+[error]    |          Not found: TypeName
+[error]    |----------------------------------------------------------------------------
+[error]    | Explanation (enabled by `-explain`)
+[error]    |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]    | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]    | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]    | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]    | `class`, `enum`, or `trait` declarations.
+[error]    |
+[error]    | Identifiers refer to matching declarations in their environment, or they can be
+[error]    | imported from elsewhere.
+[error]    |
+[error]    | Possible reasons why no matching declaration was found:
+[error]    |  - The declaration or the use is mis-spelt.
+[error]    |  - An import is missing.
+[error]     ----------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/ZIOPreludeSupportSpec.scala:60:29 
+[error] 60 |      assert(schema1.reflect.typeName)(
+[error]    |             ^^^^^^^^^^^^^^^^^^^^^^^^
+[error]    |value typeName is not a member of zio.blocks.schema.Reflect.Bound[
+[error]    |  Option[zio.blocks.schema.ZIOPreludeSupportSpec.Name]], but could be made available as an extension method.
+[error]    |
+[error]    |The following import might make progress towards fixing the problem:
+[error]    |
+[error]    |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]    |  reflectiveUncheckedNonOverloadedSelectable
+[error]    |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/ZIOPreludeSupportSpec.scala:62:10 
+[error] 62 |          TypeName.option(
+[error]    |          ^^^^^^^^
+[error]    |          Not found: TypeName
+[error]    |----------------------------------------------------------------------------
+[error]    | Explanation (enabled by `-explain`)
+[error]    |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]    | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]    | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]    | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]    | `class`, `enum`, or `trait` declarations.
+[error]    |
+[error]    | Identifiers refer to matching declarations in their environment, or they can be
+[error]    | imported from elsewhere.
+[error]    |
+[error]    | Possible reasons why no matching declaration was found:
+[error]    |  - The declaration or the use is mis-spelt.
+[error]    |  - An import is missing.
+[error]     ----------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/ZIOPreludeSupportSpec.scala:105:29 
+[error] 105 |      assert(schema1.reflect.typeName)(
+[error]     |             ^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Bound[
+[error]     |  List[zio.blocks.schema.ZIOPreludeSupportSpec.Name]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala-3/zio/blocks/schema/ZIOPreludeSupportSpec.scala:107:10 
+[error] 107 |          TypeName.list(
+[error]     |          ^^^^^^^^
+[error]     |          Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/OpticSpec.scala:3307:15 
+[error] 3307 |      typeName = TypeName(Namespace(Seq("zio", "blocks", "schema"), Seq("OpticSpec")), "Wrapper"),
+[error]      |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]      |constructor Wrapper in class Wrapper: (
+[error]      |  wrapped:
+[error]      |    zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding,
+[error]      |      zio.blocks.schema.OpticSpecTypes.Record1]
+[error]      |  ,
+[error]      |id: zio.blocks.schema.TypeId[zio.blocks.schema.OpticSpecTypes.Wrapper],
+[error]      |  wrapperPrimitiveType:
+[error]      |    Option[
+[error]      |      zio.blocks.schema.PrimitiveType[zio.blocks.schema.OpticSpecTypes.Wrapper]]
+[error]      |    ,
+[error]      |  wrapperBinding:
+[error]      |    zio.blocks.schema.binding.Binding[
+[error]      |      zio.blocks.schema.binding.BindingType.Wrapper[
+[error]      |        zio.blocks.schema.OpticSpecTypes.Wrapper,
+[error]      |        zio.blocks.schema.OpticSpecTypes.Record1],
+[error]      |      zio.blocks.schema.OpticSpecTypes.Wrapper]
+[error]      |  ,
+[error]      |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]      |  :
+[error]      |  zio.blocks.schema.Reflect.Wrapper[zio.blocks.schema.binding.Binding,
+[error]      |    zio.blocks.schema.OpticSpecTypes.Wrapper,
+[error]      |    zio.blocks.schema.OpticSpecTypes.Record1] does not have a parameter typeName
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:153:19 
+[error] 153 |          typeName = TypeName.long
+[error]     |          ^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Primitive: (primitiveType: zio.blocks.schema.PrimitiveType[Long],
+[error]     |  id: zio.blocks.schema.TypeId[Long],
+[error]     |  primitiveBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Primitive, Long]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  : zio.blocks.schema.Reflect.Primitive[zio.blocks.schema.binding.Binding, Long] does not have a parameter typeName
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:182:20 
+[error] 182 |        assert(int1.typeName)(equalTo(TypeName.int)) &&
+[error]     |               ^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Int], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:182:38 
+[error] 182 |        assert(int1.typeName)(equalTo(TypeName.int)) &&
+[error]     |                                      ^^^^^^^^
+[error]     |                                      Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:203:21 
+[error] 203 |          typeName = TypeName.long,
+[error]     |                     ^^^^^^^^
+[error]     |                     Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:223:46 
+[error] 223 |        val record2 = record1.copy(typeName = TypeName(Namespace(Seq("zio", "blocks", "schema")), "Tuple4"))
+[error]     |                                              ^^^^^^^^
+[error]     |                                              Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:268:29 
+[error] 268 |        assert(tuple4Reflect.typeName)(
+[error]     |               ^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, (Byte,
+[error]     |  Short, Int, Long)], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:270:12 
+[error] 270 |            TypeName[(Byte, Short, Int, Long)](
+[error]     |            ^^^^^^^^
+[error]     |            Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:273:18 
+[error] 273 |              Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:273:33 
+[error] 273 |              Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error]     |                                 ^^^^^^^^
+[error]     |                                 Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:273:49 
+[error] 273 |              Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error]     |                                                 ^^^^^^^^
+[error]     |                                                 Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:273:63 
+[error] 273 |              Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error]     |                                                               ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:366:29 
+[error] 366 |        assert(eitherReflect.typeName)(
+[error]     |               ^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Variant[zio.blocks.schema.binding.Binding,
+[error]     |  Either[Int, Long]], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:368:12 
+[error] 368 |            TypeName[Either[Int, Long]](Namespace(Seq("scala", "util")), "Either", Seq(TypeName.int, TypeName.long))
+[error]     |            ^^^^^^^^
+[error]     |            Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:368:87 
+[error] 368 |            TypeName[Either[Int, Long]](Namespace(Seq("scala", "util")), "Either", Seq(TypeName.int, TypeName.long))
+[error]     |                                                                                       ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:368:101 
+[error] 368 |            TypeName[Either[Int, Long]](Namespace(Seq("scala", "util")), "Either", Seq(TypeName.int, TypeName.long))
+[error]     |                                                                                                     ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:433:19 
+[error] 433 |          typeName = TypeName.list(TypeName.double),
+[error]     |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Sequence: (element: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Double],
+[error]     |  id: zio.blocks.schema.TypeId[List[Double]],
+[error]     |  seqBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Seq[List], List[Double]]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Sequence[zio.blocks.schema.binding.Binding, Double,
+[error]     |    List] does not have a parameter typeName
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:479:25 
+[error] 479 |        assert(sequence1.typeName)(
+[error]     |               ^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Sequence[zio.blocks.schema.binding.Binding, Int,
+[error]     |  Vector], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:480:18 
+[error] 480 |          equalTo(TypeName[Vector[Int]](Namespace.scalaCollectionImmutable, "Vector", Seq(TypeName.int)))
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:480:90 
+[error] 480 |          equalTo(TypeName[Vector[Int]](Namespace.scalaCollectionImmutable, "Vector", Seq(TypeName.int)))
+[error]     |                                                                                          ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:505:19 
+[error] 505 |          typeName = TypeName.list(TypeName.double),
+[error]     |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Sequence: (element: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Double],
+[error]     |  id: zio.blocks.schema.TypeId[List[Double]],
+[error]     |  seqBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Seq[List], List[Double]]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Sequence[zio.blocks.schema.binding.Binding, Double,
+[error]     |    List] does not have a parameter typeName
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:531:19 
+[error] 531 |          typeName = TypeName.map(TypeName.short, TypeName.float),
+[error]     |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Map: (key: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Short],
+[error]     |  value: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Float],
+[error]     |  id: zio.blocks.schema.TypeId[Map[Short, Float]],
+[error]     |  mapBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Map[Map], Map[Short, Float]]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Map[zio.blocks.schema.binding.Binding, Short,
+[error]     |    Float, Map] does not have a parameter typeName
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:571:20 
+[error] 571 |        assert(map1.typeName)(
+[error]     |               ^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Map[zio.blocks.schema.binding.Binding, Int, Long, Map²
+[error]     |  ], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error]     |
+[error]     |
+[error]     |where:    Map  is a class in object Reflect
+[error]     |          Map² is a trait in package scala.collection.immutable
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:572:18 
+[error] 572 |          equalTo(TypeName[Map[Int, Long]](Namespace.scalaCollectionImmutable, "Map", Seq(TypeName.int, TypeName.long)))
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:572:90 
+[error] 572 |          equalTo(TypeName[Map[Int, Long]](Namespace.scalaCollectionImmutable, "Map", Seq(TypeName.int, TypeName.long)))
+[error]     |                                                                                          ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:572:104 
+[error] 572 |          equalTo(TypeName[Map[Int, Long]](Namespace.scalaCollectionImmutable, "Map", Seq(TypeName.int, TypeName.long)))
+[error]     |                                                                                                        ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:593:19 
+[error] 593 |          typeName = TypeName.map(TypeName.int, TypeName.long),
+[error]     |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Map: (key: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Int],
+[error]     |  value: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Long],
+[error]     |  id: zio.blocks.schema.TypeId[Map[Int, Long]],
+[error]     |  mapBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Map[Map], Map[Int, Long]]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Map[zio.blocks.schema.binding.Binding, Int, Long,
+[error]     |    Map] does not have a parameter typeName
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:606:19 
+[error] 606 |          typeName = TypeName.map(TypeName.int, TypeName.long),
+[error]     |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |method apply in object Map: (key: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Int],
+[error]     |  value: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Long],
+[error]     |  id: zio.blocks.schema.TypeId[Map[Int, Long]],
+[error]     |  mapBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Map[Map], Map[Int, Long]]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Map[zio.blocks.schema.binding.Binding, Int, Long,
+[error]     |    Map] does not have a parameter typeName
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:657:24 
+[error] 657 |        assert(dynamic1.typeName)(equalTo(TypeName.dynamicValue)) &&
+[error]     |               ^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Dynamic[zio.blocks.schema.binding.Binding], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:657:42 
+[error] 657 |        assert(dynamic1.typeName)(equalTo(TypeName.dynamicValue)) &&
+[error]     |                                          ^^^^^^^^
+[error]     |                                          Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:703:48 
+[error] 703 |        val wrapper2 = wrapper1.copy(typeName = TypeName(Namespace(Seq("zio", "blocks", "schema")), "Tuple4"))
+[error]     |                                                ^^^^^^^^
+[error]     |                                                Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:726:30 
+[error] 726 |        assert(wrapperReflect.typeName)(
+[error]     |               ^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Wrapper[zio.blocks.schema.binding.Binding,
+[error]     |  zio.blocks.schema.ReflectSpec.Wrapper², Long], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error]     |
+[error]     |
+[error]     |where:    Wrapper  is a class in object Reflect
+[error]     |          Wrapper² is a class in object ReflectSpec
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:727:18 
+[error] 727 |          equalTo(TypeName[Wrapper](Namespace(Seq("zio", "blocks", "schema"), Seq("ReflectSpec")), "Wrapper"))
+[error]     |                  ^^^^^^^^
+[error]     |                  Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:762:82 
+[error] 762 |        val deferred4 = Primitive(PrimitiveType.Int(Validation.Numeric.Positive), TypeName.int, Binding.Primitive.int)
+[error]     |                                                                                  ^^^^^^^^
+[error]     |                                                   Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:787:25 
+[error] 787 |        assert(deferred1.typeName)(equalTo(TypeName.year)) &&
+[error]     |               ^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Deferred[zio.blocks.schema.binding.Binding,
+[error]     |  java.time.Year], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:787:43 
+[error] 787 |        assert(deferred1.typeName)(equalTo(TypeName.year)) &&
+[error]     |                                           ^^^^^^^^
+[error]     |                                           Not found: TypeName
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:838:25 
+[error] 838 |        assert(deferred1.typeName)(equalTo(null))
+[error]     |               ^^^^^^^^^^^^^^^^^^
+[error]     |value typeName is not a member of zio.blocks.schema.Reflect.Deferred[zio.blocks.schema.binding.Binding, Any], but could be made available as an extension method.
+[error]     |
+[error]     |The following import might make progress towards fixing the problem:
+[error]     |
+[error]     |  import izumi.reflect.dottyreflection.ReflectionUtil.
+[error]     |  reflectiveUncheckedNonOverloadedSelectable
+[error]     |
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/ReflectSpec.scala:849:13 
+[error] 849 |    typeName = TypeName(Namespace(Seq("zio", "blocks", "schema"), Seq("ReflectSpec")), "Wrapper"),
+[error]     |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[error]     |constructor Wrapper in class Wrapper: (wrapped: zio.blocks.schema.Reflect[zio.blocks.schema.binding.Binding, Long],
+[error]     |  id: zio.blocks.schema.TypeId[zio.blocks.schema.ReflectSpec.Wrapper],
+[error]     |  wrapperPrimitiveType:
+[error]     |    Option[
+[error]     |      zio.blocks.schema.PrimitiveType[zio.blocks.schema.ReflectSpec.Wrapper]]
+[error]     |  ,
+[error]     |  wrapperBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Wrapper[
+[error]     |        zio.blocks.schema.ReflectSpec.Wrapper, Long],
+[error]     |      zio.blocks.schema.ReflectSpec.Wrapper]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Wrapper[zio.blocks.schema.binding.Binding,
+[error]     |    zio.blocks.schema.ReflectSpec.Wrapper, Long] does not have a parameter typeName
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:165:25 
+[error] 165 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding, Tuple4, ?]]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[Tuple4],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, Tuple4]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  : zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, Tuple4] does not have a parameter typeName
+[error] 166 |                  namespace = Namespace(Seq("scala")),
+[error] 167 |                  name = "Tuple4",
+[error] 168 |                  params = Seq(TypeName.byte, TypeName.short, TypeName.int, TypeName.long)
+[error] 169 |                ),
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:222:25 
+[error] 222 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding, Record1, ?]]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[Record1],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, Record1]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  : zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, Record1] does not have a parameter typeName
+[error] 223 |                  namespace = Namespace(Seq("zio", "blocks", "schema"), Seq("SchemaSpec", "spec")),
+[error] 224 |                  name = "Record-1"
+[error] 225 |                ),
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:271:25 
+[error] 271 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding,
+[error]     |        Record-2[i-8, i-32], ?]
+[error]     |    ]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[Record-2[i-8, i-32]],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, Record-2[i-8, i-32]]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  :
+[error]     |  zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding,
+[error]     |    Record-2[i-8, i-32]] does not have a parameter typeName
+[error] 272 |                  namespace = Namespace(Seq("zio", "blocks", "schema"), Seq("SchemaSpec", "spec")),
+[error] 273 |                  name = "Record-2",
+[error] 274 |                  params = Seq(TypeName.byte, TypeName.int)
+[error] 275 |                ),
+[error] -- Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/test/scala/zio/blocks/schema/SchemaSpec.scala:311:25 
+[error] 311 |                typeName = TypeName(
+[error]     |                ^
+[error]     |method apply in object Record: (
+[error]     |  fields:
+[error]     |    IndexedSeq[
+[error]     |      zio.blocks.schema.Term[zio.blocks.schema.binding.Binding, Record3, ?]]
+[error]     |  ,
+[error]     |id: zio.blocks.schema.TypeId[Record3],
+[error]     |  recordBinding:
+[error]     |    zio.blocks.schema.binding.Binding[
+[error]     |      zio.blocks.schema.binding.BindingType.Record, Record3]
+[error]     |  ,
+[error]     |doc: zio.blocks.schema.Doc, modifiers: Seq[zio.blocks.schema.Modifier.Reflect])
+[error]     |  : zio.blocks.schema.Reflect.Record[zio.blocks.schema.binding.Binding, Record3] does not have a parameter typeName
+[error] 312 |                  namespace = Namespace(Seq("zio", "blocks", "schema"), Seq("SchemaSpec", "spec")),
+[error] 313 |                  name = "Record3"
+[error] 314 |                ),
+[error] 137 errors found
+[error] (Test / compileIncremental) Compilation failed
+[error] Total time: 21 s, completed Dec 29, 2025, 9:33:12 AM

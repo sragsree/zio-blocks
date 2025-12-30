@@ -1,0 +1,22 @@
+[info] welcome to sbt 1.11.7 (Homebrew Java 25.0.1)
+[info] loading settings for project zio-blocks-build-build from sbt-updates.sbt...
+[info] loading project definition from /Users/sssreeni/Documents/Antigravity-works/zio-blocks/project/project
+[info] loading settings for project zio-blocks-build from plugins.sbt...
+[info] loading project definition from /Users/sssreeni/Documents/Antigravity-works/zio-blocks/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (16514 settings) ...
+[info] set current project to root (in build file:/Users/sssreeni/Documents/Antigravity-works/zio-blocks/)
+[info] set current project to zio-blocks-schema (in build file:/Users/sssreeni/Documents/Antigravity-works/zio-blocks/)
+[info] compiling 14 Scala sources to /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/jvm/target/scala-3.3.7/classes ...
+[error] -- [E141] Type Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/TypeIdVersionSpecific.scala:4:75 
+[error] 4 |  inline def derive[A <: AnyKind]: TypeId[A] = ${ TypeIdMacros.deriveMacro[A] }
+[error]   |                                                                           ^
+[error]   |                                             Missing type parameters for A
+[error]   |-----------------------------------------------------------------------------
+[error]   | Explanation (enabled by `-explain`)
+[error]   |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]   | A fully applied type is expected but A takes 0 parameters
+[error]    -----------------------------------------------------------------------------
+[error] one error found
+[error] (Compile / compileIncremental) Compilation failed
+[error] Total time: 5 s, completed Dec 29, 2025, 9:32:16 AM

@@ -11,7 +11,7 @@ sealed trait PrimitiveType[A] {
 
   def toDynamicValue(value: A): DynamicValue
 
-  def typeName: TypeName[A]
+  def id: TypeId[A]
 
   def validation: Validation[A]
 }
@@ -22,7 +22,7 @@ object PrimitiveType {
 
     def toDynamicValue(value: scala.Unit): DynamicValue = new DynamicValue.Primitive(PrimitiveValue.Unit)
 
-    def typeName: TypeName[scala.Unit] = TypeName.unit
+    def id: TypeId[scala.Unit] = TypeId.unit
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -38,7 +38,7 @@ object PrimitiveType {
     def toDynamicValue(value: scala.Boolean): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.Boolean(value))
 
-    def typeName: TypeName[scala.Boolean] = TypeName.boolean
+    def id: TypeId[scala.Boolean] = TypeId.boolean
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -53,7 +53,7 @@ object PrimitiveType {
   case class Byte(validation: Validation[scala.Byte]) extends PrimitiveType[scala.Byte] {
     def toDynamicValue(value: scala.Byte): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Byte(value))
 
-    def typeName: TypeName[scala.Byte] = TypeName.byte
+    def id: TypeId[scala.Byte] = TypeId.byte
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -68,7 +68,7 @@ object PrimitiveType {
   case class Short(validation: Validation[scala.Short]) extends PrimitiveType[scala.Short] {
     def toDynamicValue(value: scala.Short): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Short(value))
 
-    def typeName: TypeName[scala.Short] = TypeName.short
+    def id: TypeId[scala.Short] = TypeId.short
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -83,7 +83,7 @@ object PrimitiveType {
   case class Int(validation: Validation[scala.Int]) extends PrimitiveType[scala.Int] {
     def toDynamicValue(value: scala.Int): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Int(value))
 
-    def typeName: TypeName[scala.Int] = TypeName.int
+    def id: TypeId[scala.Int] = TypeId.int
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -98,7 +98,7 @@ object PrimitiveType {
   case class Long(validation: Validation[scala.Long]) extends PrimitiveType[scala.Long] {
     def toDynamicValue(value: scala.Long): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Long(value))
 
-    def typeName: TypeName[scala.Long] = TypeName.long
+    def id: TypeId[scala.Long] = TypeId.long
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -113,7 +113,7 @@ object PrimitiveType {
   case class Float(validation: Validation[scala.Float]) extends PrimitiveType[scala.Float] {
     def toDynamicValue(value: scala.Float): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Float(value))
 
-    def typeName: TypeName[scala.Float] = TypeName.float
+    def id: TypeId[scala.Float] = TypeId.float
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -128,7 +128,7 @@ object PrimitiveType {
   case class Double(validation: Validation[scala.Double]) extends PrimitiveType[scala.Double] {
     def toDynamicValue(value: scala.Double): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Double(value))
 
-    def typeName: TypeName[scala.Double] = TypeName.double
+    def id: TypeId[scala.Double] = TypeId.double
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -143,7 +143,7 @@ object PrimitiveType {
   case class Char(validation: Validation[scala.Char]) extends PrimitiveType[scala.Char] {
     def toDynamicValue(value: scala.Char): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Char(value))
 
-    def typeName: TypeName[scala.Char] = TypeName.char
+    def id: TypeId[scala.Char] = TypeId.char
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -159,7 +159,7 @@ object PrimitiveType {
     def toDynamicValue(value: Predef.String): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.String(value))
 
-    def typeName: TypeName[Predef.String] = TypeName.string
+    def id: TypeId[Predef.String] = TypeId.string
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -174,7 +174,7 @@ object PrimitiveType {
   case class BigInt(validation: Validation[scala.BigInt]) extends PrimitiveType[scala.BigInt] {
     def toDynamicValue(value: scala.BigInt): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.BigInt(value))
 
-    def typeName: TypeName[scala.BigInt] = TypeName.bigInt
+    def id: TypeId[scala.BigInt] = TypeId.bigInt
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -190,7 +190,7 @@ object PrimitiveType {
     def toDynamicValue(value: scala.BigDecimal): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.BigDecimal(value))
 
-    def typeName: TypeName[scala.BigDecimal] = TypeName.bigDecimal
+    def id: TypeId[scala.BigDecimal] = TypeId.bigDecimal
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -206,7 +206,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.DayOfWeek): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.DayOfWeek(value))
 
-    def typeName: TypeName[java.time.DayOfWeek] = TypeName.dayOfWeek
+    def id: TypeId[java.time.DayOfWeek] = TypeId.dayOfWeek
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -221,7 +221,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.Duration): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.Duration(value))
 
-    def typeName: TypeName[java.time.Duration] = TypeName.duration
+    def id: TypeId[java.time.Duration] = TypeId.duration
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -237,7 +237,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.Instant): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.Instant(value))
 
-    def typeName: TypeName[java.time.Instant] = TypeName.instant
+    def id: TypeId[java.time.Instant] = TypeId.instant
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -253,7 +253,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.LocalDate): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.LocalDate(value))
 
-    def typeName: TypeName[java.time.LocalDate] = TypeName.localDate
+    def id: TypeId[java.time.LocalDate] = TypeId.localDate
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -269,7 +269,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.LocalDateTime): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.LocalDateTime(value))
 
-    def typeName: TypeName[java.time.LocalDateTime] = TypeName.localDateTime
+    def id: TypeId[java.time.LocalDateTime] = TypeId.localDateTime
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -285,7 +285,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.LocalTime): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.LocalTime(value))
 
-    def typeName: TypeName[java.time.LocalTime] = TypeName.localTime
+    def id: TypeId[java.time.LocalTime] = TypeId.localTime
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -300,7 +300,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.Month): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.Month(value))
 
-    def typeName: TypeName[java.time.Month] = TypeName.month
+    def id: TypeId[java.time.Month] = TypeId.month
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -316,7 +316,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.MonthDay): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.MonthDay(value))
 
-    def typeName: TypeName[java.time.MonthDay] = TypeName.monthDay
+    def id: TypeId[java.time.MonthDay] = TypeId.monthDay
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -333,7 +333,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.OffsetDateTime): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.OffsetDateTime(value))
 
-    def typeName: TypeName[java.time.OffsetDateTime] = TypeName.offsetDateTime
+    def id: TypeId[java.time.OffsetDateTime] = TypeId.offsetDateTime
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -349,7 +349,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.OffsetTime): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.OffsetTime(value))
 
-    def typeName: TypeName[java.time.OffsetTime] = TypeName.offsetTime
+    def id: TypeId[java.time.OffsetTime] = TypeId.offsetTime
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -364,7 +364,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.Period): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.Period(value))
 
-    def typeName: TypeName[java.time.Period] = TypeName.period
+    def id: TypeId[java.time.Period] = TypeId.period
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -379,7 +379,7 @@ object PrimitiveType {
   case class Year(validation: Validation[java.time.Year]) extends PrimitiveType[java.time.Year] {
     def toDynamicValue(value: java.time.Year): DynamicValue = new DynamicValue.Primitive(new PrimitiveValue.Year(value))
 
-    def typeName: TypeName[java.time.Year] = TypeName.year
+    def id: TypeId[java.time.Year] = TypeId.year
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -395,7 +395,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.YearMonth): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.YearMonth(value))
 
-    def typeName: TypeName[java.time.YearMonth] = TypeName.yearMonth
+    def id: TypeId[java.time.YearMonth] = TypeId.yearMonth
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -410,7 +410,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.ZoneId): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.ZoneId(value))
 
-    def typeName: TypeName[java.time.ZoneId] = TypeName.zoneId
+    def id: TypeId[java.time.ZoneId] = TypeId.zoneId
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -426,7 +426,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.ZoneOffset): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.ZoneOffset(value))
 
-    def typeName: TypeName[java.time.ZoneOffset] = TypeName.zoneOffset
+    def id: TypeId[java.time.ZoneOffset] = TypeId.zoneOffset
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -442,7 +442,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.time.ZonedDateTime): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.ZonedDateTime(value))
 
-    def typeName: TypeName[java.time.ZonedDateTime] = TypeName.zonedDateTime
+    def id: TypeId[java.time.ZonedDateTime] = TypeId.zonedDateTime
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -458,7 +458,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.util.UUID): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.UUID(value))
 
-    def typeName: TypeName[java.util.UUID] = TypeName.uuid
+    def id: TypeId[java.util.UUID] = TypeId.uuid
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,
@@ -474,7 +474,7 @@ object PrimitiveType {
     def toDynamicValue(value: java.util.Currency): DynamicValue =
       new DynamicValue.Primitive(new PrimitiveValue.Currency(value))
 
-    def typeName: TypeName[java.util.Currency] = TypeName.currency
+    def id: TypeId[java.util.Currency] = TypeId.currency
 
     private[schema] def fromDynamicValue(
       value: DynamicValue,

@@ -116,7 +116,7 @@ object Binding {
   }
 
   object Record {
-    def some[A <: AnyRef]: Record[Some[A]] = new Record(
+    def some[A]: Record[Some[A]] = new Record(
       constructor = new Constructor[Some[A]] {
         def usedRegisters: RegisterOffset = RegisterOffset(objects = 1)
 
@@ -127,7 +127,7 @@ object Binding {
         def usedRegisters: RegisterOffset = RegisterOffset(objects = 1)
 
         def deconstruct(out: Registers, baseOffset: RegisterOffset, in: Some[A]): Unit =
-          out.setObject(baseOffset, 0, in.get)
+          out.setObject(baseOffset, 0, in.get.asInstanceOf[AnyRef])
       }
     )
 

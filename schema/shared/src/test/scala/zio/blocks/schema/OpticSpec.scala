@@ -3122,6 +3122,11 @@ object OpticSpec extends ZIOSpecDefault {
 }
 
 object OpticSpecTypes {
+  def makeOwner(packages: Seq[String], terms: Seq[String] = Nil): Owner = {
+    val pkgSegs  = packages.map(Owner.Package(_))
+    val termSegs = terms.map(Owner.Term(_))
+    Owner((pkgSegs ++ termSegs).toList)
+  }
 
   case class Record1(b: Boolean, f: Float)
 
@@ -3304,7 +3309,7 @@ object OpticSpecTypes {
 
     val reflect: Reflect.Wrapper[Binding, Wrapper, Record1] = new Reflect.Wrapper(
       wrapped = Schema[Record1].reflect,
-      typeName = TypeName(Namespace(Seq("zio", "blocks", "schema"), Seq("OpticSpec")), "Wrapper"),
+      id = TypeId.nominal("Wrapper", makeOwner(Seq("zio", "blocks", "schema"), Seq("OpticSpec")), Nil),
       wrapperPrimitiveType = None,
       wrapperBinding = Binding.Wrapper(
         wrap = Wrapper.apply,

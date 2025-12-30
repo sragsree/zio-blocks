@@ -1,0 +1,166 @@
+[info] welcome to sbt 1.11.7 (Homebrew Java 25.0.1)
+[info] loading settings for project zio-blocks-build-build from sbt-updates.sbt...
+[info] loading project definition from /Users/sssreeni/Documents/Antigravity-works/zio-blocks/project/project
+[info] loading settings for project zio-blocks-build from plugins.sbt...
+[info] loading project definition from /Users/sssreeni/Documents/Antigravity-works/zio-blocks/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (16514 settings) ...
+[info] set current project to root (in build file:/Users/sssreeni/Documents/Antigravity-works/zio-blocks/)
+[info] set current project to zio-blocks-schema (in build file:/Users/sssreeni/Documents/Antigravity-works/zio-blocks/)
+[info] compiling 14 Scala sources to /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/jvm/target/scala-3.3.7/classes ...
+[error] -- [E006] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/SchemaVersionSpecific.scala:785:22 
+[error] 785 |                id = $tpeName,
+[error]     |                      ^^^^^^^
+[error]     |                      Not found: tpeName - did you mean ByName?
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     | Each identifier in Scala needs a matching declaration. There are two kinds of
+[error]     | identifiers: type identifiers and value identifiers. Value identifiers are introduced
+[error]     | by `val`, `def`, or `object` declarations. Type identifiers are introduced by `type`,
+[error]     | `class`, `enum`, or `trait` declarations.
+[error]     |
+[error]     | Identifiers refer to matching declarations in their environment, or they can be
+[error]     | imported from elsewhere.
+[error]     |
+[error]     | Possible reasons why no matching declaration was found:
+[error]     |  - The declaration or the use is mis-spelt.
+[error]     |  - An import is missing.
+[error]      ---------------------------------------------------------------------------
+[error] -- [E007] Type Mismatch Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/SchemaVersionSpecific.scala:887:44 
+[error] 887 |          '{ new Schema($schema.reflect.id($tpeName)).asInstanceOf[Schema[T]] }
+[error]     |                                            ^^^^^^^
+[error]     |  Found:    (tpeName : scala.quoted.Expr[zio.blocks.schema.TypeId[T]])
+[error]     |  Required: scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     |
+[error]     | Tree:
+[error]     |
+[error]     | tpeName
+[error]     |
+[error]     | I tried to show that
+[error]     |   (tpeName : scala.quoted.Expr[zio.blocks.schema.TypeId[T]])
+[error]     | conforms to
+[error]     |   scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     | but none of the attempts shown below succeeded:
+[error]     |
+[error]     |   ==> (tpeName : scala.quoted.Expr[zio.blocks.schema.TypeId[T]])  <:  scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     |     ==> zio.blocks.schema.TypeId[T]  <:  zio.blocks.schema.TypeId[s]
+[error]     |       ==> s  <:  T
+[error]     |         ==> s  <:  Nothing in frozen constraint
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |         ==> Any  <:  T
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |         ==> Any  <:  T in frozen constraint
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |     ==> scala.quoted.Expr[zio.blocks.schema.TypeId[T]]  <:  scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     |       ==> zio.blocks.schema.TypeId[T]  <:  zio.blocks.schema.TypeId[s]
+[error]     |         ==> s  <:  T
+[error]     |           ==> s  <:  Nothing in frozen constraint
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |           ==> Any  <:  T
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |           ==> Any  <:  T in frozen constraint
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |
+[error]     | The tests were made under a constraint with:
+[error]     |  uninstantiated variables: A, T, X0
+[error]     |  constrained types:
+[error]     |   [A <: AnyRef]
+[error]     |     (implicit element: zio.blocks.schema.Schema[A]):
+[error]     |       zio.blocks.schema.Schema[Option[A]]
+[error]     |   ,
+[error]     | [T](x: T): (scala.quoted.Quotes) ?=> scala.quoted.Expr[T],
+[error]     |   [A](reflect: zio.blocks.schema.Reflect.Bound[A]): zio.blocks.schema.Schema[A]
+[error]     |     ,
+[error]     | [X0]: X0, [T](x: (scala.quoted.Quotes) ?=> scala.quoted.Expr[T]): T
+[error]     |  bounds:
+[error]     |      A >: vt & AnyRef <: AnyRef & vt
+[error]     |      T
+[error]     |      A := s
+[error]     |      X0
+[error]     |      T := zio.blocks.schema.TypeId[s]
+[error]     |  ordering:
+[error]     |  co-deps:
+[error]     |  contra-deps:
+[error]      ---------------------------------------------------------------------------
+[error] -- [E007] Type Mismatch Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala-3/zio/blocks/schema/SchemaVersionSpecific.scala:895:44 
+[error] 895 |          '{ new Schema($schema.reflect.id($tpeName)).asInstanceOf[Schema[T]] }
+[error]     |                                            ^^^^^^^
+[error]     |  Found:    (tpeName : scala.quoted.Expr[zio.blocks.schema.TypeId[T]])
+[error]     |  Required: scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     |---------------------------------------------------------------------------
+[error]     | Explanation (enabled by `-explain`)
+[error]     |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[error]     |
+[error]     | Tree:
+[error]     |
+[error]     | tpeName
+[error]     |
+[error]     | I tried to show that
+[error]     |   (tpeName : scala.quoted.Expr[zio.blocks.schema.TypeId[T]])
+[error]     | conforms to
+[error]     |   scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     | but none of the attempts shown below succeeded:
+[error]     |
+[error]     |   ==> (tpeName : scala.quoted.Expr[zio.blocks.schema.TypeId[T]])  <:  scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     |     ==> zio.blocks.schema.TypeId[T]  <:  zio.blocks.schema.TypeId[s]
+[error]     |       ==> s  <:  T
+[error]     |         ==> s  <:  Nothing in frozen constraint
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |         ==> Any  <:  T
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |         ==> Any  <:  T in frozen constraint
+[error]     |           ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |     ==> scala.quoted.Expr[zio.blocks.schema.TypeId[T]]  <:  scala.quoted.Expr[zio.blocks.schema.TypeId[s]]
+[error]     |       ==> zio.blocks.schema.TypeId[T]  <:  zio.blocks.schema.TypeId[s]
+[error]     |         ==> s  <:  T
+[error]     |           ==> s  <:  Nothing in frozen constraint
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |           ==> Any  <:  T
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |           ==> Any  <:  T in frozen constraint
+[error]     |             ==> Any  <:  Nothing in frozen constraint  = false
+[error]     |
+[error]     | The tests were made under a constraint with:
+[error]     |  uninstantiated variables: A, T, X0
+[error]     |  constrained types:
+[error]     |   [A <: AnyRef]
+[error]     |     (implicit element: zio.blocks.schema.Schema[A]):
+[error]     |       zio.blocks.schema.Schema[Option[A]]
+[error]     |   ,
+[error]     | [T](x: T): (scala.quoted.Quotes) ?=> scala.quoted.Expr[T],
+[error]     |   [A](reflect: zio.blocks.schema.Reflect.Bound[A]): zio.blocks.schema.Schema[A]
+[error]     |     ,
+[error]     | [X0]: X0, [T](x: (scala.quoted.Quotes) ?=> scala.quoted.Expr[T]): T
+[error]     |  bounds:
+[error]     |      A >: vt & AnyRef <: AnyRef & vt
+[error]     |      T
+[error]     |      A := s
+[error]     |      X0
+[error]     |      T := zio.blocks.schema.TypeId[s]
+[error]     |  ordering:
+[error]     |  co-deps:
+[error]     |  contra-deps:
+[error]      ---------------------------------------------------------------------------
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/json/JsonBinaryCodecDeriver.scala:2436:15 
+[error] 2436 |      typeName.namespace == Namespace.scala && typeName.name == "Option" &&
+[error]      |      ^^^^^^^^^^^^^^^^^^
+[error]      |      value namespace is not a member of zio.blocks.schema.TypeId[A]
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/json/JsonBinaryCodecDeriver.scala:2447:15 
+[error] 2447 |      typeName.namespace == Namespace.scala && typeName.name == "Option" &&
+[error]      |      ^^^^^^^^^^^^^^^^^^
+[error]      |      value namespace is not a member of zio.blocks.schema.TypeId[A]
+[error] -- [E008] Not Found Error: /Users/sssreeni/Documents/Antigravity-works/zio-blocks/schema/shared/src/main/scala/zio/blocks/schema/json/JsonBinaryCodecDeriver.scala:2476:13 
+[error] 2476 |    typeName.namespace == Namespace.scala && typeName.name.startsWith("Tuple")
+[error]      |    ^^^^^^^^^^^^^^^^^^
+[error]      |    value namespace is not a member of zio.blocks.schema.TypeId[A]
+[error] 6 errors found
+[error] (Compile / compileIncremental) Compilation failed
+[error] Total time: 5 s, completed Dec 29, 2025, 9:30:21 AM
